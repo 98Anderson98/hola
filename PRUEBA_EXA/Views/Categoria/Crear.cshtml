@@ -1,0 +1,34 @@
+﻿@model PRUEBA_EXA.Models.Categoria
+@{
+    ViewData["Title"] = "Crear Categoria";
+}
+
+<h1>Crear</h1>
+
+<form method="post" asp-action="Crear">
+    <div class="border p-3">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="form-group">
+            <label asp-for="NombreCategoria">Nombre de la Categoria</label>
+            <input asp-for="NombreCategoria" class="form-control" />
+            <span asp-validation-for="NombreCategoria" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Orden">Orden</label>
+            <input asp-for="Orden" class="form-control" />
+            <span asp-validation-for="Orden" class="text-danger"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Descripcion">Descripcion</label>
+            <input asp-for="Descripcion" class="form-control" />
+            <span asp-validation-for="Descripcion" class="text-danger"></span>
+        </div>
+        <br />
+        <button type="submit" class="btn btn-primary">Crear</button>
+        <a asp-action="Index" class="btn btn-success">Regresar</a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

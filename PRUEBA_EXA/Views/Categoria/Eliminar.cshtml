@@ -1,0 +1,29 @@
+﻿@model PRUEBA_EXA.Models.Categoria
+@{
+    ViewData["Title"] = "Eliminar Categoria";
+}
+
+<h1>Eliminar</h1>
+
+<form method="post" asp-action="Eliminar">
+    <input asp-for="Id" hidden />
+    
+    <div class="border p-3">
+        <h3>¿Está seguro que desea eliminar la categoría "@Model.NombreCategoria"?</h3>
+        <div class="form-group">
+            <label>Nombre de la Categoria</label>
+            <input asp-for="NombreCategoria" class="form-control" disabled />
+        </div>
+        <div class="form-group">
+            <label>Orden</label>
+            <input asp-for="Orden" class="form-control" disabled />
+        </div>
+        <div class="form-group">
+            <label>Descripcion</label>
+            <input asp-for="Descripcion" class="form-control" disabled />
+        </div>
+        <br />
+        <button type="submit" class="btn btn-danger">Confirmar Eliminar</button>
+        <a asp-action="Index" class="btn btn-success">Regresar</a>
+    </div>
+</form>

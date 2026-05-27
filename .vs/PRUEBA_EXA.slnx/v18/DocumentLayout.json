@@ -1,0 +1,408 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\home\\copas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\home\\copas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\home\\mejorequipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\home\\mejorequipo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\categoria\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\home\\historia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\categoria\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\categoria\\eliminar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\categoria\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\categoria\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\views\\categoria\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\views\\categoria\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\wwwroot\\img\\laliga.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\wwwroot\\img\\laliga.jpg||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\prueba_exa.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\prueba_exa.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\datos\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\datos\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|c:\\users\\lario\\onedrive\\desktop\\examen\\prueba_exa\\prueba_exa\\prueba_exa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3A489922-AA6F-4227-B22A-8750403A0A03}|PRUEBA_EXA\\PRUEBA_EXA.csproj|solutionrelative:prueba_exa\\prueba_exa.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Copas.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Copas.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Home\\Copas.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Copas.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Home\\Copas.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T21:29:14.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Historia.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Historia.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Home\\Historia.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Historia.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Home\\Historia.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBUAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T20:38:02.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Index.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Categoria\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Index.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Categoria\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T17:56:24.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Models\\Categoria.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:34:40.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T17:49:45.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Program.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Program.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Program.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:37:10.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T21:01:17.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MejorEquipo.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\MejorEquipo.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Home\\MejorEquipo.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Home\\MejorEquipo.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Home\\MejorEquipo.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwB8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T20:59:46.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Eliminar.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Eliminar.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Categoria\\Eliminar.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Eliminar.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Categoria\\Eliminar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T20:42:18.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T20:55:18.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAiwEQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:54:53.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Crear.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Categoria\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Crear.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Categoria\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T18:14:40.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Editar.cshtml",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Views\\Categoria\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Views\\Categoria\\Editar.cshtml",
+              "RelativeToolTip": "PRUEBA_EXA\\Views\\Categoria\\Editar.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-27T18:32:11.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260527182520_PrimeraMigracion.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Migrations\\20260527182520_PrimeraMigracion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:25:20.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "favicon.ico - Icon [32x32, 32 bits, BMP]",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\wwwroot\\favicon.ico",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\wwwroot\\favicon.ico - Icon [32x32, 32 bits, BMP]",
+              "RelativeToolTip": "PRUEBA_EXA\\wwwroot\\favicon.ico - Icon [32x32, 32 bits, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-05-27T20:46:01.401Z",
+              "EditorCaption": " - Icon [32x32, 32 bits, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PRUEBA_EXA",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "RelativeToolTip": "PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T20:51:30.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "laliga.jpg",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\wwwroot\\img\\laliga.jpg",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\wwwroot\\img\\laliga.jpg",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\wwwroot\\img\\laliga.jpg",
+              "RelativeToolTip": "PRUEBA_EXA\\wwwroot\\img\\laliga.jpg",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-05-27T20:52:28.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260527181818_AjusteTablaCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Migrations\\20260527181818_AjusteTablaCategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T18:18:18.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Datos\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Datos\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Datos\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Datos\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:35:48.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:44:05.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20260527174607_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs",
+              "RelativeToolTip": "PRUEBA_EXA\\Migrations\\20260527174607_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T17:46:08.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\appsettings.json",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\appsettings.json",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\appsettings.json",
+              "RelativeToolTip": "PRUEBA_EXA\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-27T17:33:29.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PRUEBA_EXA",
+              "DocumentMoniker": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "RelativeDocumentMoniker": "PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "ToolTip": "C:\\Users\\lario\\OneDrive\\Desktop\\Examen\\PRUEBA_EXA\\PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "RelativeToolTip": "PRUEBA_EXA\\PRUEBA_EXA.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T17:35:06.56Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
